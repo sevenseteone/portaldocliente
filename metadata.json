@@ -1,0 +1,6 @@
+{
+  "name": "Portal de Leilões Premium",
+  "description": "Portal exclusivo para clientes de veículos recuperados e máquinas pesadas com interface fintech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
